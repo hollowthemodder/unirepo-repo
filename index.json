@@ -54,7 +54,7 @@
     },
     {
       "name": "cinderdesktop",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Cinder Desktop - An agent playground, built for Linux",
       "format": "tar",
       "architecture": "x86_64"
