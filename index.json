@@ -58,6 +58,13 @@
       "description": "Cinder Desktop - An agent playground, built for Linux",
       "format": "tar",
       "architecture": "x86_64"
+    },
+    {
+      "name": "linusware",
+      "version": "latest",
+      "description": "LinusWare launcher (lwlauncher) for Linux",
+      "format": "appimage",
+      "architecture": "x86_64"
     }
   ]
 }
