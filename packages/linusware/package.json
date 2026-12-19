@@ -17,5 +17,6 @@
     "comment": "Launch LinusWare",
     "categories": ["Game", "Utility"],
     "terminal": false
-  }
+  },
+  "icon_url": "https://raw.githubusercontent.com/Ring0lw/lwlauncher/main/assets/linusware.svg"
 }
